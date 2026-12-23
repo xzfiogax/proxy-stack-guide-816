@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xzfiogax.github.io/proxy-stack-guide-816/sitemap.xml
